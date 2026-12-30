@@ -1,19 +1,19 @@
 # My First Project
 
-Mera pehla Python project, mobile se banaya gaya hai.
+My first Python project, built entirely on a mobile phone.
 
 ## Projects
 
-### 1. Hello.py
-Python ki basic practice.
+### 1. hello.py
+Basic Python practice.
 
 ### 2. Student Management System
-Ek console based system jismein students ko:
-- Add kar sakte hain
-- View kar sakte hain
-- Search kar sakte hain
-- Update kar sakte hain
-- Delete kar sakte hain
+A console-based system to manage student records:
+- Add a student
+- View all students
+- Search a student
+- Update a student
+- Delete a student
 
 ## Tools Used
 - Python
